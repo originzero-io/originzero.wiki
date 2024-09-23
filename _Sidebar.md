@@ -2,7 +2,7 @@
 [Home](Home)
 
 ### Key Concepts
-- [Introduction](Introduction)
+- [Key Features](Introduction)
 - [Terms](Terms)
 
 ### Getting Started
