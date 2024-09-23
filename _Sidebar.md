@@ -1,8 +1,9 @@
-## [Quickstart](Quickstart)
+# Docs
+[Quickstart](Quickstart)
 
-## Key Concepts
+### Key Concepts
 - [Introduction](Introduction)
 - [Terms](Terms)
 
-## Getting Started
+### Getting Started
 - [Installation](Installation)
