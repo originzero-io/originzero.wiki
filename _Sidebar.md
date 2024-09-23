@@ -1,4 +1,4 @@
-## Quickstart(Quickstart)
+## [Quickstart](Quickstart)
 
 ## Key Concepts
 - [Introduction](Introduction)
