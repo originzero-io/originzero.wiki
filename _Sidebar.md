@@ -1,5 +1,5 @@
 # Docs
-[Quickstart](Quickstart)
+[Home](Home)
 
 ### Key Concepts
 - [Introduction](Introduction)
