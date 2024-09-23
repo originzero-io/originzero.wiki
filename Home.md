@@ -12,8 +12,6 @@ Originzero also allows teams to create their own workspaces, enabling members to
 
 ## 🏁 Quick Start
 
-Check out our [wiki page](https://github.com/originzero-io/originzero/wiki/Getting-Started) for full instructions on getting started.
-
 1. Clone the code:
    
         git clone https://github.com/originzero-io/originzero.git
