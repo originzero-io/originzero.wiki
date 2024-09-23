@@ -1,4 +1,4 @@
-> **OriginZero** - Collaborative low-code workflow automation tool
+**OriginZero** - Collaborative low-code workflow automation tool
 
 ***
 
