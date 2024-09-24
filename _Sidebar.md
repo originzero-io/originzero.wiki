@@ -1,5 +1,6 @@
 # Docs
-[What is Originzero?](./What-Is-Originzero)
+* [What is Originzero?](./What-Is-Originzero)
+* [Quick Start](Quick-Start)
 
 ## User Guide
  * ### Key Concepts
@@ -11,3 +12,5 @@
 
 
 ## Developer Guide
+  * [Requirements](Requirements)
+  * [Directory Structure](Directory-Structure)
