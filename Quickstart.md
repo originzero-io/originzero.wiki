@@ -1,5 +1,3 @@
-## 🏁 Quickstart
-
 1. Clone the code:
    
         git clone https://github.com/originzero-io/originzero.git
