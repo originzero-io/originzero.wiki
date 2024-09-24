@@ -1,6 +1,6 @@
 # Docs
 * [What is Originzero?](Home)
-* [Quick Start](Quick-Start)
+* [Quickstart](Quickstart)
 
 ## User Guide
  * ### Key Concepts
