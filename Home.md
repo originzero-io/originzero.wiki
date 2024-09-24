@@ -10,25 +10,6 @@ Originzero also allows teams to create their own workspaces, enabling members to
 
 ![Yayınla LinkedIn](https://github.com/user-attachments/assets/3225e639-b219-4e80-b48b-9e14e4a4ad7e)
 
-## 🏁 Quick Start
-
-1. Clone the code:
-   
-        git clone https://github.com/originzero-io/originzero.git
-        cd originzero
-
-2. Install the dependencies
-
-        npm install
-
-3. Run
-   
-        npm start
-5. Open
-   
-        http://localhost:5173
-
-
 ## 📂 Directory structure
 
 Originzero is split up in different modules which are all in a single mono repository.
