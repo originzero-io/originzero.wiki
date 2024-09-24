@@ -1,5 +1,3 @@
-## 📂 Directory structure
-
 Originzero is split up in different modules which are all in a single mono repository.
 
 The most important directories:
