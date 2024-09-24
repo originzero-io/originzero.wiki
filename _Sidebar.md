@@ -1,5 +1,5 @@
 # Docs
-[What is Originzero?](./What-Is-Originzero?)
+[What is Originzero?](./What-Is-Originzero)
 
 ## User Guide
  * ### Key Concepts
