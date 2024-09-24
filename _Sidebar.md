@@ -1,9 +1,13 @@
 # Docs
 [Home](Home)
 
-### Key Concepts
-- [Key Features](Key-Features)
-- [Terms](Terms)
+## User Guide
+ * ### Key Concepts
+   * [Key Features](Key-Features)
+   * [Terms](Terms)
 
-### Getting Started
-- [Installation](Installation)
+ * ### Getting Started
+   * [Installation](Installation)
+
+
+## Developer Guide
