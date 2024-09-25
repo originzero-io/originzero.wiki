@@ -1,10 +1,9 @@
 # Docs
 * [What is Originzero?](Home)
-* [Quickstart](Quickstart)
+* [Installation](Installition)
 
 ## User Guide
  * ### Getting Started
-   * [Installation](Installation)
    * [Key Features](Key-Features)
    * [Terms](Terms)
 
