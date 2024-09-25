@@ -1,6 +1,6 @@
 In this part of the docs we are explaining some basic application terms and definition. These things are important when you're using originzero:
 
-### Workspace:
+### Workspace: 
 Workspaces are the largest units within the application. An admin user creates a workspace, and all projects, flows, and teams exist within that workspace. Multiple workspaces can be created if needed. Each workspace has its own projects, flows, user teams, and permission structures. Workspaces can be thought of like companies.
 
 ### Project:
@@ -11,5 +11,13 @@ Each workspace can have multiple users with different roles and permissions. The
 
 ### Flow:
 Flows are where workflows and low-code development happen. All node-based development takes place in this environment. Flows are organized under a specific project within a workspace, but their location can be changed if necessary. Flows are the technical development spaces where companies work on their projects.
+
+   * **Node:**
+Nodes are functional units, similar to functions in traditional programming. From a set of available nodes in the panel, you select the 
+one that fits your needs and drag it into the editor. After configuring the internal settings of the nodes, they are connected to each 
+other according to your logical flow.
+
+   * **Edge:**
+Edges are the connectors between nodes.
 
   
