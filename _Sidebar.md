@@ -3,12 +3,10 @@
 * [Quickstart](Quickstart)
 
 ## User Guide
- * ### Key Concepts
-   * [Key Features](Key-Features)
-   * [Terms](Terms)
-
  * ### Getting Started
    * [Installation](Installation)
+   * [Key Features](Key-Features)
+   * [Terms](Terms)
 
 
 ## Developer Guide
