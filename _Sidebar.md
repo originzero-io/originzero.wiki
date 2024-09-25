@@ -1,6 +1,6 @@
 # Docs
 * [What is Originzero?](Home)
-* [Installation](Installition)
+* [Installation](Installation)
 
 ## User Guide
  * ### Getting Started
