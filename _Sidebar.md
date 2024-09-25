@@ -6,7 +6,11 @@
  * ### Getting Started
    * [Key Features](Key-Features)
    * [Terms & Definitions](Terms)
-
+ * ### Using Originzero
+   * [Workspaces](Workspaces)
+   * [Projects](Projects)
+   * [Team Management](Team-Management)
+   * [Creating Your First Flow](Creating-Your-First-Flow)
 
 ## Developer Guide
   * [Requirements](Requirements)
