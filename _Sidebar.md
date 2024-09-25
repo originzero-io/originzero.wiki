@@ -5,7 +5,7 @@
 ## User Guide
  * ### Getting Started
    * [Key Features](Key-Features)
-   * [Terms](Terms)
+   * [Terms & Definitions](Terms)
 
 
 ## Developer Guide
