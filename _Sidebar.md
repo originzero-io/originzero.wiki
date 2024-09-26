@@ -10,7 +10,9 @@
    * [Workspaces](Workspaces)
    * [Projects](Projects)
    * [Team Management](Team-Management)
-   * [Creating Your First Flow](Creating-Your-First-Flow)
+   * [Flows](Flows)
+     * [Creating Your First Flow](Creating-Your-First-Flow)
+     * [Core Nodes](Core-Nodes)
 
 ## Developer Guide
   * [Requirements](Requirements)
