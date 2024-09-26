@@ -7,9 +7,10 @@
    * [Key Features](Key-Features)
    * [Terms & Definitions](Terms)
  * ### Using Originzero
-   * [Workspaces](Workspaces)
-   * [Projects](Projects)
-   * [Team Management](Team-Management)
+   * [Control Panel Layout](Control-Panel-Layout)
+     * [Workspaces](Workspaces)
+     * [Projects](Projects)
+     * [Team Management](Team-Management)
    * [Flows](Flows)
      * [Creating Your First Flow](Creating-Your-First-Flow)
      * [Core Nodes](Core-Nodes)
