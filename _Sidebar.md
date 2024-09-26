@@ -8,12 +8,12 @@
    * [Terms & Definitions](Terms)
  * ## Using Originzero
    * **Control Panel**
-     * [Layout](CP-Layout)
+     * [Layout](Control-Panel-Layout)
      * [Workspaces](Workspaces)
      * [Projects](Projects)
      * [Team Management](Team-Management)
    * **Flow Editor**
-     * [Layout](FE-Layout)
+     * [Layout](Flow-Editor-Layout)
      * [Creating Your First Flow](Creating-Your-First-Flow)
      * [Core Nodes](Core-Nodes)
 
