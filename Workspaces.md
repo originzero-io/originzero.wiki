@@ -5,3 +5,6 @@ Workspaces are the largest units within the application. An admin user creates a
 The panel on the left in the image is the Workspace panel. This is the panel where Workspaces are managed. New workspaces can be added by clicking the "+" button, the name of an existing workspace can be edited by clicking the pencil icon next to its name, and workspaces can be deleted by clicking the delete button. There is no limit to the number of workspaces you can add. Projects can also be added under workspaces. Adding projects is important for grouping flows and directing teams to the relevant tasks.
 
 **Note: When a workspace is deleted, all projects and flows within it will also be automatically deleted.**
+
+### Projects:
+
