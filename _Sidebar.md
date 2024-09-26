@@ -10,7 +10,6 @@
    * **Control Panel**
      * [Layout](Control-Panel-Layout)
      * [Workspaces](Workspaces)
-     * [Projects](Projects)
      * [Notes](Notes)
      * [Team Management](Team-Management)
    * **Flow Editor**
