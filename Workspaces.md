@@ -8,3 +8,7 @@ The panel on the left in the image is the Workspace panel. This is the panel whe
 
 ### Projects:
 
+Projects are contained within workspaces. Each flow belongs to a project. A workspace can have multiple projects, and each project can have several flows. Projects represent the initiatives or tasks that companies or organizations work on. Projects group flows. They are editable and can be deleted. When a project is deleted, all flows within it are also deleted.
+
+
+
