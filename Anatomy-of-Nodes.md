@@ -1,3 +1,23 @@
+# Table of Contents
+
+- [Introduction](#introduction)
+- [Inputs](#inputs)
+  - [Value Inputs](#value-inputs)
+  - [Trigger Inputs](#trigger-inputs)
+- [Outputs](#outputs)
+  - [Event Outputs](#event-outputs)
+  - [Value Outputs](#value-outputs)
+- [Initial States](#initial-states)
+  - [Configuring Initial Values](#configuring-initial-values)
+  - [Configuring Events and Behaviors](#configuring-events-and-behaviors)
+    - [Events](#events)
+    - [Trigger Handles](#trigger-handles)
+    - [Trigger Attributes](#trigger-attributes)
+    - [Frozen Handles](#frozen-handles)
+- [Summary](#summary)
+
+# Introduction
+
 Each node has inputs and outputs and configuration parameters. The terminology is the same for all nodes, but each node may have its own inputs and outputs. In this section, all the features of a node will be discussed via HTTP Request node. The aim is to learn everything about node configuration and how it works.
 
 ![Ekran Resmi 2024-10-03 12 57 58](https://github.com/user-attachments/assets/d3b92a81-34b6-4ab8-b8c1-520d4ad4b6c4)
@@ -10,7 +30,7 @@ In some situations, you may want a node to be triggered by certain events. For e
 
 All input and output types will be discussed in detail below:
 
-# ↘️ Inputs 
+# Inputs 
 ## Trigger Inputs
 
 If we want a node to be triggered by the event output of another node, we must make a connection to this handle.
@@ -27,7 +47,7 @@ For example, as shown in the image above, we started a 5-second Delay using a tr
 
 Value inputs are like the parameters of a function; a function cannot work without them. All other nodes connected to the node must complete their work and produce a value. When this happens, all the value inputs of the node are filled. The node gets triggered and checks if all its value inputs are filled; if they are, it starts working, otherwise, it waits. Value inputs, as the name suggests, hold a value. These values can be primitive or reference types, such as numbers, strings, booleans, arrays, objects, or null.
 
-# ↗️ Outputs
+# Outputs
 
 ## Event Outputs
 
@@ -42,7 +62,7 @@ When a node is triggered, it continues to operate based on its inputs and config
 For another example, let's say nodes A and C are connected to node B. When node A finishes, it triggers node B. Node B checks if all value inputs are filled; if node C hasn’t finished, node B will not work because its inputs are incomplete. When node C finishes and fills the value outputs, node B is triggered again, checks all value inputs, and starts working if they are all filled.
 
 
-# 🎛️ Node Configuration Menu
+# Initial States
 
 Each node has its own configuration panel. It is used to make internal settings of the node and to make initial settings. The panel can be opened by double-clicking on the node in the Flow Editor. Each node's own internal settings are made in this panel. In addition, the default behaviors for the inputs and outputs mentioned above are determined.
 
@@ -74,6 +94,6 @@ We mentioned that each node can be triggered from another node's event output vi
 
 We mentioned that a node deletes all its value inputs after it completes its work. However, in some scenarios we may not want this to happen. Even if the node has worked and finished its work, there may be situations where we do not want some input values ​​to be deleted. For such situations, we need to freeze the value values ​​that we do not want to be deleted from the configuration panel. When we do this, the values ​​of the frozen inputs will not be deleted even if the node has finished its work. To freeze a value, it is enough to click the lock icon next to it. To end the freeze, you can click the lock icon again to return it to its previous state.
 
-# 📜 Summary
+# Summary
 
 In this document, we have discussed the anatomy of a node. We covered how a node works, how to set up the initial settings, and the purpose of its inputs and outputs. Nodes are similar to functions in traditional programming, regardless of the programming language. With the Originzero low-code automation tool, nodes are enhanced with features like asynchronous operation, simultaneous, and parallel processing based on the scenario. Although each node's inputs and outputs may vary, their general structure remains the same. Understanding the basic anatomy of a node is key to understanding low-code automation systems.
