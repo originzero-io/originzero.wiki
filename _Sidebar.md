@@ -14,6 +14,7 @@
      * [Team Management](Team-Management)
    * **Flow Editor**
      * [Layout](Flow-Editor-Layout)
+     * [Anatomy of Flow](Anatomy-of-Flow)
      * [Anatomy of Nodes](Anatomy-of-Nodes)
      * [Core Nodes](Core-Nodes)
      * [Creating Your First Flow](Creating-Your-First-Flow)
