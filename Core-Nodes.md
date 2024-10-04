@@ -1,0 +1,3 @@
+# Introduction 
+Originzero low-code workflow automation tool has some core nodes. In addition, it aims to create a node system that can be easily developed by collaborators. In other words, the nodes in the current system are of course not enough to create some systems, the main goal is to create an extensible node system. In this way, everyone can develop their own nodes with a little javascript and a little typescript knowledge. This document includes the descriptions of the core nodes developed by Originzero developers so far. This document is important for understanding the core nodes as well as the working mechanism of a flow.
+
