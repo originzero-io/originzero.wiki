@@ -50,3 +50,6 @@ Nodes should:
 
    Define well what action the node will take when it throw an error while running. Each node has an error event output. If the node 
    gives an error, the node gives an output from this end.
+
+
+The general principles and perspective are as follows. The rest of the document will explain what to consider when creating the content of each file. Thus, some abstract parts will become a little more concrete.
