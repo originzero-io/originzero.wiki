@@ -39,7 +39,7 @@ Nodes should:
   automatically prevents you from making a number type input from a string type output. Be sure to determine the input types of the node you 
   are writing well and write your function according to this type.
 
-- **be consistent in what they send.**
+- **be consistent in output value types.**
 
   The output end of the node should always produce the same type of value. For example, if you have determined the type of the node's A 
   output as number, the node should produce number output no matter how it operates. It is important to pay attention to this because nodes 
