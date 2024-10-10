@@ -24,6 +24,6 @@
   * [Directory Structure](Directory-Structure)
   * Creating Nodes
      * [Overview](Overview)
-     * [Logic File](Logic-File)
      * [UI File](UI-File)
+     * [Logic File](Logic-File)
      * [Icon File](Icon-File)
