@@ -20,4 +20,6 @@ other according to your logical flow.
    * **Edge:**
 Edges are the connectors between nodes.
 
+   * **Handle:**
+The ends of the node that are connected. The input and output points. All edges are connected to handles.
   
