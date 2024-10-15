@@ -77,7 +77,7 @@ export default class PID extends BaseNode {
   async execute() {
     const setPoint = this.getParameter("SetPoint");
     const parameters = this.getAllNodeConfig();
-    this.sendStatus({ message: "çalıştı", color: "success" });
+    this.sendStatus({ message: "worked", color: "success" });
     this.returnOutput({
       pid: { setPoint, ...parameters },
     });
