@@ -31,5 +31,96 @@ There are some important built-in functions you should know when you are creatin
   using the returnOutput method and giving the node's output object as a parameter.
 
 
+**Note: All nodes are derived from the BaseNode class. Any class that does not derive from the BaseNode class is not a node. The above built-in methods are derived from the BaseNode class. If they do not derive from here, these methods will not be accessible.**
 
 
+**Samples:**
+
+* HTTP Request Node: 
+```javascript
+import axios from "axios";
+import BaseNode from "../../BaseNode";
+
+export default class HttpRequest extends BaseNode {
+  async execute() {
+    const url = this.getNodeConfig("url") as string;
+    const { data } = await axios.get(url);
+    this.returnOutput({
+      response: data,
+    });
+  }
+}
+```
+* PID Node: 
+```javascript
+import BaseNode from "../../BaseNode";
+import { Node } from "../../types";
+
+export default class PID extends BaseNode {
+  constructor(self: Node) {
+    super(self);
+    this.registerEvent("stop", this.stopEvent);
+  }
+
+  stopEvent() {
+    console.log("PID STOP EVENT RUN !!!");
+    const parameters = this.getAllNodeConfig();
+    const stopParameters = {
+      ...parameters,
+      on_off: "off",
+    };
+    this.returnOutput({
+      pid: { ...stopParameters },
+    });
+  }
+
+  async execute() {
+    const setPoint = this.getParameter("SetPoint");
+    const parameters = this.getAllNodeConfig();
+    this.sendStatus({ message: "çalıştı", color: "success" });
+    this.returnOutput({
+      pid: { setPoint, ...parameters },
+    });
+  }
+}
+```
+
+* Combine Node: 
+```javascript
+import BaseNode from "../../BaseNode";
+
+export default class Combine extends BaseNode {
+  async execute() {
+    let combined = "";
+    const spaceCharacter = this.getNodeConfig("space_character");
+
+    Object.values(this.getAllParameters()).forEach((param: string) => {
+      combined = `${combined}${spaceCharacter}${param}`;
+    });
+    this.returnOutput({
+      result: combined,
+    });
+  }
+}
+```
+
+* Split Node: 
+```javascript
+import BaseNode from "../../BaseNode";
+
+export default class Split extends BaseNode {
+  async execute() {
+    const splitCharacter = this.getNodeConfig("split_character");
+    const splitted = this.getParameter("value").split(splitCharacter);
+
+    this.returnOutput({
+      result: splitted,
+    });
+  }
+}
+```
+
+The above examples are examples of using methods inherited from the BaseClass class and creating nodes that do meaningful work with it.
+The .node.ts file focuses only on the function of the node. When you call this class in the class property of the object in the .ui.ts file, you combine these functions with the appearance of that node.
+
+The logic of creating a new node is like this. For development suggestions and discussions, please contact us via Github discussion or discord server.
