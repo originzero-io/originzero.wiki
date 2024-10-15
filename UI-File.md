@@ -27,6 +27,9 @@ Let's take the HTTP Request node as an example again:
 To create this node in the editor, your .ui.ts file should look like this:
 
 ```javascript
+import { Node } from "../../types";
+import HttpRequest from "./HttpRequest.node.ts";
+
 const HTTP_REQUEST: Node["data"] = {
   ioEngine: {
     targetCount: 1,
